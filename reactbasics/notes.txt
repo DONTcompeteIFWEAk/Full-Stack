@@ -1,0 +1,9 @@
+#to initialise npm
+npm init 
+
+#to install parcel 
+npm install -D parcel
+
+#caret and tilde 
+caret - ^
+tilde ~
